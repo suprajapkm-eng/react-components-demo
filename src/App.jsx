@@ -11,3 +11,9 @@ export default function MyApp(){
       </div>
     );
 }
+import Aboutpage from './Aboutpage';
+export default function App(){
+  return(
+    <div><Aboutpage/></div>
+  );
+}
